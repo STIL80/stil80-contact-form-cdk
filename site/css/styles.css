@@ -1,0 +1,9 @@
+body { font-family: system-ui, sans-serif; margin: 0; background: #f6f7f9; color: #1d1f23; }
+main { max-width: 36rem; margin: 3rem auto; padding: 0 1rem; }
+form { display: grid; gap: .5rem; }
+input, textarea { font: inherit; padding: .5rem; border: 1px solid #b8bcc4; border-radius: 4px; }
+button { justify-self: start; font: inherit; padding: .6rem 1.2rem; border: 0; border-radius: 4px; background: #1f4fd1; color: #fff; cursor: pointer; }
+button[disabled] { opacity: .6; cursor: progress; }
+.hp-field { position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden; }
+.form-message.success { color: #1b7f3b; }
+.form-message.error { color: #b3261e; }

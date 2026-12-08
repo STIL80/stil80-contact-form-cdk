@@ -1,0 +1,43 @@
+{
+  "name": "stil80-contact-form-cdk",
+  "version": "0.1.0",
+  "description": "Serverless contact-form backend for stil80.com: API Gateway HTTP API, Lambda (Node 24, arm64), DynamoDB rate limiting, SES, plus a private S3 + CloudFront staging site.",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "synth:staging": "cdk synth -c env=staging",
+    "synth:prod": "cdk synth -c env=prod",
+    "cdk": "cdk"
+  },
+  "keywords": [
+    "aws",
+    "cdk",
+    "serverless",
+    "lambda",
+    "api-gateway",
+    "dynamodb",
+    "ses",
+    "cloudfront",
+    "contact-form"
+  ],
+  "author": "Austin Still",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1186.0",
+    "@aws-sdk/client-sesv2": "^3.1186.0",
+    "@aws-sdk/client-ssm": "^3.1186.0",
+    "@aws-sdk/lib-dynamodb": "^3.1186.0",
+    "aws-cdk-lib": "^2.278.0",
+    "constructs": "^10.8.1"
+  },
+  "devDependencies": {
+    "@types/aws-lambda": "^8.10.164",
+    "@types/node": "^26.6.11",
+    "aws-cdk": "^2.1149.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}

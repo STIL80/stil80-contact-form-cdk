@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# CDK build output
+cdk.out/
+.cdk.staging/
+
+# Compiled output
+*.js
+*.d.ts
+!site/**/*.js
+
+# Secrets and local config (never commit)
+.env
+.env.*
+*.pem
+*.key
+cdk.context.json
+
+# Logs, archives, backups
+*.log
+*.zip
+*.bundle
+backup*/
+*-backup*/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Example portfolio: contact form</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main>
+    <h1>Get in touch</h1>
+    <p>Example static page for the staging site. Replace <code>./site</code> with your own build.</p>
+
+    <form id="contact-form" novalidate>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" maxlength="100" required autocomplete="name">
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" maxlength="254" required autocomplete="email">
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="6" maxlength="5000" required></textarea>
+
+      <!-- Honeypot: hidden from people, filled in by many bots. See docs/contact-api.md. -->
+      <div class="hp-field" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+      </div>
+
+      <button type="submit">Send message</button>
+      <p class="form-message" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+  <script src="js/contact-form.js"></script>
+</body>
+</html>
